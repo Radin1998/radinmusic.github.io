@@ -110,7 +110,7 @@
 <body class="flex flex-col items-center px-6 py-12 md:py-20">
 
     <!-- HERO VIDEO: Fixed for clean looping with no controls -->
-    <div class="video-container shadow-2xl mb-8">
+    <div class="video-container shadow-2xl mb-10">
         <video 
             class="clean-video" 
             autoplay 
@@ -127,12 +127,12 @@
     </div>
 
     <!-- CENTERED BOOKING CALLOUT & PRESS KIT BUTTON -->
-    <div class="flex flex-col items-center justify-center mb-10">
-        <div class="flex items-center gap-1.5 text-accent uppercase tracking-[0.22em] text-xs font-bold mb-3">
-            <span>Book Radin here</span>
-            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+    <div class="flex flex-col items-center justify-center mb-12 text-center">
+        <div class="flex items-center justify-center gap-2 text-[#2D241E] uppercase tracking-[0.14em] text-2xl md:text-3xl font-extrabold mb-4">
+            <span>Book Here</span>
+            <i data-lucide="arrow-down" class="w-6 h-6 md:w-7 md:h-7 text-accent stroke-[2.5]"></i>
         </div>
-        <a href="https://drive.google.com/drive/u/3/home" target="_blank" rel="noopener noreferrer" class="btn-presskit-lg">
+        <a href="https://drive.google.com/file/d/1TbZMCEbxo_W2rzbtHiP6kiHGWaArsoMa/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-presskit-lg">
             <span>Press Kit</span>
             <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#BC8A5F]"></i>
         </a>
@@ -184,4 +184,53 @@
 
         <!-- VIDEO GALLERY -->
         <div id="gallery-videos" class="columns-1 md:columns-2 lg:columns-3 gap-4" style="display:none;">
-            <div class="
+            <div class="media-card yt-short">
+                <iframe src="https://www.youtube.com/embed/S1O2ERgULfg?modestbranding=1&rel=0" title="Radin Performance 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="media-card yt-short">
+                <iframe src="https://www.youtube.com/embed/SOzQEY-413k?modestbranding=1&rel=0" title="Radin Performance 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="media-card yt-short">
+                <iframe src="https://www.youtube.com/embed/28V_kofYsBM?modestbranding=1&rel=0" title="Radin Performance 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="media-card yt-short">
+                <iframe src="https://www.youtube.com/embed/eqjXTKkX56A?modestbranding=1&rel=0" title="Radin Performance 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex items-center gap-10 mt-24 mb-10">
+        <a href="https://instagram.com/radin_music_" target="_blank" class="text-[#8B735B] hover:text-[#2D241E] transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+        <a href="mailto:contact@djradin.com" class="text-[#8B735B] hover:text-[#2D241E] transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></a>
+        <a href="https://wa.me/447597446761" target="_blank" class="text-[#8B735B] hover:text-[#2D241E] transition-colors"><i data-lucide="message-circle" class="w-5 h-5"></i></a>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        lucide.createIcons();
+
+        function switchGallery(type) {
+            const photos = document.getElementById('gallery-photos');
+            const videos = document.getElementById('gallery-videos');
+            const tabPhotos = document.getElementById('tab-photos');
+            const tabVideos = document.getElementById('tab-videos');
+
+            if (type === 'photos') {
+                photos.style.display = 'block';
+                videos.style.display = 'none';
+                tabPhotos.classList.add('active');
+                tabVideos.classList.remove('active');
+            } else {
+                photos.style.display = 'none';
+                videos.style.display = 'block';
+                tabVideos.classList.add('active');
+                tabPhotos.classList.remove('active');
+            }
+        }
+        
+        function toggleModal(show) {
+            console.log("Chat clicked");
+        }
+    </script>
+</body>
+</html>
